@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    >
+    <meta name="theme-color" content="#07090d">
+    <title>{{ page.title | default: 'Trips' }} | {{ site.title }}</title>
+    <meta name="description" content="Interactive 3D travel atlas — {{ site.title }}">
+    <link rel="stylesheet" href="{{ '/assets/css/trips.css' | relative_url }}">
+  </head>
+  <body class="trips-app">
+    {{ content }}
+
+    <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.41.4"></script>
+    <script defer src="{{ '/assets/js/trips-globe.js' | relative_url }}"></script>
+  </body>
+</html>

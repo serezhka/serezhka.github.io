@@ -24,7 +24,12 @@ bundle install
 
 ## Local development
 
+macOS ships Ruby 2.6 at `/usr/bin/ruby` — Chirpy will not work with it.
+Put Homebrew Ruby first, then serve:
+
 ```shell
+export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH"
+bundle install
 bundle exec jekyll serve --watch
 ```
 
